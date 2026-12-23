@@ -14,7 +14,7 @@
   <line x1="36" y1="44" x2="340" y2="44" stroke="#21262d" stroke-width="1"/>
 
   <g transform="translate(36, 80)">
-    <text x="0" y="0" class="sans" font-size="28" font-weight="700" fill="#00c4ff">130</text>
+    <text x="0" y="0" class="sans" font-size="28" font-weight="700" fill="#00c4ff">133</text>
     <text x="0" y="18" class="mono" font-size="10.5" fill="#8b949e">Contributions (1y)</text>
   </g>
   <g transform="translate(198, 80)">
@@ -27,7 +27,7 @@
   </g>
   <g transform="translate(198, 138)">
     <text x="0" y="0" class="sans" font-size="28" font-weight="700" fill="#f0f6fc">1</text>
-    <text x="0" y="18" class="mono" font-size="10.5" fill="#8b949e">Star (2 own repos)</text>
+    <text x="0" y="18" class="mono" font-size="10.5" fill="#8b949e">Star (3 own repos)</text>
   </g>
 
   <!-- Vertical separator -->
