@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="880" height="248" role="img" aria-label="Tiiing-Ww — CS @ ZJGSU, Building AI agents, LLM tooling &amp; multimodal bridges">
+  <defs>
+    <pattern id="dots-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#30363d" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="rg-c" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00c4ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00c4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rg-m" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2e93" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ff2e93" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="880" height="248" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(4px, -3px); } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .cursor { animation: blink 1.15s infinite; }
+      .drift { animation: drift 9s ease-in-out infinite; }
+      .ring-spin { transform-origin: 730px 124px; animation: spinSlow 42s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Base card matching GitHub dark canvas -->
+  <rect x="0" y="0" width="880" height="248" rx="16" fill="#0d1117"/>
+  <rect x="0.75" y="0.75" width="878.5" height="246.5" rx="15.5" fill="none" stroke="#262c36" stroke-width="1.5"/>
+
+  <!-- Subtle halftone print grid -->
+  <rect x="18" y="18" width="844" height="212" rx="10" fill="url(#dots-dark)"/>
+
+  <!-- Ambient CMYK dream halos (clipped cleanly to card) -->
+  <g clip-path="url(#card-clip)">
+    <circle cx="712" cy="102" r="145" fill="url(#rg-c)"/>
+    <circle cx="758" cy="144" r="140" fill="url(#rg-m)"/>
+  </g>
+
+  <!-- Corner print crop / registration marks -->
+  <g fill="none" stroke="#566070" stroke-width="1.25" stroke-linecap="square" opacity="0.85">
+    <path d="M24 38 V24 H38"/>
+    <path d="M842 24 H856 V38"/>
+    <path d="M24 210 V224 H38"/>
+    <path d="M842 224 H856 V210"/>
+  </g>
+
+  <!-- Top editorial bar: handle + CMYK print strip -->
+  <g transform="translate(52, 46)">
+    <text x="0" y="0" class="mono" font-size="11.5" letter-spacing="1.6" fill="#8b949e">CMYK  ·  @TING47307-CMYK</text>
+  </g>
+  <g transform="translate(749, 36)">
+    <rect x="0" y="0" width="16" height="8" rx="1.5" fill="#00c4ff"/>
+    <rect x="21" y="0" width="16" height="8" rx="1.5" fill="#ff2e93"/>
+    <rect x="42" y="0" width="16" height="8" rx="1.5" fill="#ffd60a"/>
+    <rect x="63" y="0" width="16" height="8" rx="1.5" fill="#e6edf3"/>
+  </g>
+
+  <!-- Subtle hairline -->
+  <line x1="52" y1="60" x2="828" y2="60" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Geometric CMYK orbital / lucid-dream mark on the right -->
+  <g opacity="0.9">
+    <g class="ring-spin">
+      <circle cx="730" cy="124" r="64" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="730" cy="60" r="3.5" fill="#00c4ff"/>
+      <circle cx="794" cy="124" r="3" fill="#ff2e93"/>
+      <circle cx="730" cy="188" r="3.5" fill="#ffd60a"/>
+    </g>
+    <g class="drift">
+      <circle cx="718" cy="116" r="34" fill="none" stroke="#00c4ff" stroke-width="1.6" opacity="0.72"/>
+      <circle cx="742" cy="122" r="34" fill="none" stroke="#ff2e93" stroke-width="1.6" opacity="0.72"/>
+      <circle cx="730" cy="140" r="34" fill="none" stroke="#ffd60a" stroke-width="1.4" opacity="0.65"/>
+    </g>
+    <!-- Center registration crosshair -->
+    <g stroke="#e6edf3" stroke-width="1.2" opacity="0.85">
+      <circle cx="730" cy="124" r="8" fill="#0d1117" stroke="#e6edf3" stroke-width="1.2"/>
+      <line x1="714" y1="124" x2="746" y2="124"/>
+      <line x1="730" y1="108" x2="730" y2="140"/>
+    </g>
+  </g>
+
+  <!-- Main display title with subtle risograph CMYK offset -->
+  <g transform="translate(52, 130)">
+    <text x="-3.2" y="2.2" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#00c4ff" opacity="0.62">Tiiing-Ww</text>
+    <text x="3.2" y="-1.8" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#ff2e93" opacity="0.58">Tiiing-Ww</text>
+    <text x="0" y="0" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#f0f6fc">Tiiing-Ww</text>
+    <rect x="299" y="-6" width="14" height="5" rx="1" fill="#ffd60a" class="cursor"/>
+  </g>
+
+  <!-- Direct, grounded intro line -->
+  <text x="54" y="164" class="sans" font-size="17" font-weight="500" fill="#c9d1d9">Building AI agents, LLM tooling &amp; multimodal bridges.</text>
+
+  <!-- School & location -->
+  <text x="54" y="198" class="mono" font-size="12.5" fill="#8b949e">CS sophomore @ ZJGSU  ·  Zhejiang, China</text>
+
+  <!-- Status pill bottom-right (flush with x=828) -->
+  <g transform="translate(632, 180)">
+    <rect x="0" y="0" width="196" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="17" cy="14" r="4" fill="#2ea043"/>
+    <text x="29" y="18" class="mono" font-size="11" fill="#c9d1d9">open to SWE / AI intern</text>
+  </g>
+</svg>
