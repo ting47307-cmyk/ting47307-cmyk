@@ -303,6 +303,12 @@ def main() -> None:
     if not pattern.search(content):
         raise SystemExit(f"Markers not found in {README_PATH}")
     updated = pattern.sub(lambda _: build_table(merged, opened), content, count=1)
+    updated = re.sub(
+        r"(img\.shields\.io/badge/OSS_PRs-)\d+(_merged-)",
+        rf"\g<1>{merged_total}\g<2>",
+        updated,
+        count=1,
+    )
     if updated != content:
         README_PATH.write_text(updated, encoding="utf-8")
         print(f"Updated README.md ({merged_total} merged, {open_total} open)")
