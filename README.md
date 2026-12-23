@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Tiiing-Ww — CS @ ZJGSU, Building AI agents, LLM tooling &amp; multimodal bridges" src="./assets/header-light.svg" width="100%">
+  <img alt="Chuting Wu — Building AI agents, LLM tooling &amp; multimodal bridges" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -11,9 +11,11 @@
   <img src="https://img.shields.io/badge/Status-Open_to_Internships-2ea043?style=flat-square" alt="Open to internships">
 </p>
 
-### Hi! I'm Tiiing-Ww 👋
+### Hi! I'm Chuting Wu 👋
 
-I'm a second-year **Computer Science** undergrad at **Zhejiang Gongshang University**, based in Zhejiang, China.
+<sub>浙江工商大学计算机大二 · 专注 AI Agent 与工程工具 · 寻找 SWE / AI 实习</sub>
+
+I'm a second-year **Computer Science** undergrad at **Zhejiang Gongshang University**, based in Hangzhou, China.
 
 - Building **AI agent systems**, **LLM tooling**, and **cross-platform multimodal bridges**
 - Contributing to open-source AI, RAG, and security projects

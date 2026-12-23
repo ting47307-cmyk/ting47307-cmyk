@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="880" height="248" role="img" aria-label="Tiiing-Ww — CS @ ZJGSU, Building AI agents, LLM tooling &amp; multimodal bridges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="880" height="248" role="img" aria-label="Chuting Wu — Building AI agents, LLM tooling &amp; multimodal bridges">
   <defs>
     <pattern id="dots-light" width="18" height="18" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.9" fill="#c9c4b8" opacity="0.55"/>
@@ -85,17 +85,17 @@
 
   <!-- Main display title with subtle risograph CMYK offset -->
   <g transform="translate(52, 130)">
-    <text x="-3.0" y="2.0" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#00a8e8" opacity="0.48">Tiiing-Ww</text>
-    <text x="3.0" y="-1.6" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#e6007e" opacity="0.45">Tiiing-Ww</text>
-    <text x="0" y="0" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#18181b">Tiiing-Ww</text>
-    <rect x="299" y="-6" width="14" height="5" rx="1" fill="#e6007e" class="cursor"/>
+    <text x="-3.0" y="2.0" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#00a8e8" opacity="0.48">Chuting Wu</text>
+    <text x="3.0" y="-1.6" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#e6007e" opacity="0.45">Chuting Wu</text>
+    <text x="0" y="0" class="sans" font-size="60" font-weight="800" letter-spacing="-2" fill="#18181b">Chuting Wu</text>
+    <rect x="336" y="-6" width="14" height="5" rx="1" fill="#e6007e" class="cursor"/>
   </g>
 
   <!-- Direct, grounded intro line -->
   <text x="54" y="164" class="sans" font-size="17" font-weight="500" fill="#3f3d37">Building AI agents, LLM tooling &amp; multimodal bridges.</text>
 
   <!-- School & location -->
-  <text x="54" y="198" class="mono" font-size="12.5" fill="#635f56">CS sophomore @ ZJGSU  ·  Zhejiang, China</text>
+  <text x="54" y="198" class="mono" font-size="12.5" fill="#635f56">CS sophomore  ·  Hangzhou, China</text>
 
   <!-- Status pill bottom-right (flush with x=828) -->
   <g transform="translate(632, 180)">
