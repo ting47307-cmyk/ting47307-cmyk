@@ -62,7 +62,7 @@
     <rect x="765.9" y="124.6" width="14.1" height="3.4" rx="2.5" fill="#00c4ff" opacity="0.48"><title>20:00 — 1 events</title></rect>
     <rect x="784.5" y="54.0" width="14.1" height="74.0" rx="2.5" fill="#ff2e93" opacity="1"><title>21:00 — 22 events</title></rect>
     <rect x="803.1" y="97.7" width="14.1" height="30.3" rx="2.5" fill="#00c4ff" opacity="0.48"><title>22:00 — 9 events</title></rect>
-    <rect x="821.7" y="124.6" width="14.1" height="3.4" rx="2.5" fill="#00c4ff" opacity="0.48"><title>23:00 — 1 events</title></rect>
+    <rect x="821.7" y="121.3" width="14.1" height="6.7" rx="2.5" fill="#00c4ff" opacity="0.48"><title>23:00 — 2 events</title></rect>
   </g>
   <g>
     <text x="401.3" y="146" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">00</text>
@@ -71,5 +71,5 @@
     <text x="735.8" y="146" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">18</text>
     <text x="828.7" y="146" text-anchor="middle" class="mono" font-size="10" fill="#8b949e">23</text>
   </g>
-  <text x="838" y="166" text-anchor="end" class="mono" font-size="9.5" fill="#8b949e">updated 2026-12-24 · public data only</text>
+  <text x="838" y="166" text-anchor="end" class="mono" font-size="9.5" fill="#8b949e">updated 2026-12-25 · public data only</text>
 </svg>
