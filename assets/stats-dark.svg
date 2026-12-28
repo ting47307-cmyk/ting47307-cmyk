@@ -41,7 +41,7 @@
   <g>
     <rect x="394.2" y="97.7" width="14.1" height="30.3" rx="2.5" fill="#00c4ff" opacity="0.48"><title>00:00 — 9 events</title></rect>
     <rect x="412.8" y="107.8" width="14.1" height="20.2" rx="2.5" fill="#00c4ff" opacity="0.48"><title>01:00 — 6 events</title></rect>
-    <rect x="431.4" y="107.8" width="14.1" height="20.2" rx="2.5" fill="#00c4ff" opacity="0.48"><title>02:00 — 6 events</title></rect>
+    <rect x="431.4" y="104.5" width="14.1" height="23.5" rx="2.5" fill="#00c4ff" opacity="0.48"><title>02:00 — 7 events</title></rect>
     <rect x="450.0" y="125.0" width="14.1" height="3.0" rx="2.5" fill="#21262d" opacity="0.7"><title>03:00 — 0 events</title></rect>
     <rect x="468.6" y="121.3" width="14.1" height="6.7" rx="2.5" fill="#00c4ff" opacity="0.48"><title>04:00 — 2 events</title></rect>
     <rect x="487.2" y="125.0" width="14.1" height="3.0" rx="2.5" fill="#21262d" opacity="0.7"><title>05:00 — 0 events</title></rect>
@@ -57,7 +57,7 @@
     <rect x="673.0" y="124.6" width="14.1" height="3.4" rx="2.5" fill="#00c4ff" opacity="0.48"><title>15:00 — 1 events</title></rect>
     <rect x="691.6" y="121.3" width="14.1" height="6.7" rx="2.5" fill="#00c4ff" opacity="0.48"><title>16:00 — 2 events</title></rect>
     <rect x="710.2" y="124.6" width="14.1" height="3.4" rx="2.5" fill="#00c4ff" opacity="0.48"><title>17:00 — 1 events</title></rect>
-    <rect x="728.8" y="121.3" width="14.1" height="6.7" rx="2.5" fill="#00c4ff" opacity="0.48"><title>18:00 — 2 events</title></rect>
+    <rect x="728.8" y="117.9" width="14.1" height="10.1" rx="2.5" fill="#00c4ff" opacity="0.48"><title>18:00 — 3 events</title></rect>
     <rect x="747.3" y="124.6" width="14.1" height="3.4" rx="2.5" fill="#00c4ff" opacity="0.48"><title>19:00 — 1 events</title></rect>
     <rect x="765.9" y="124.6" width="14.1" height="3.4" rx="2.5" fill="#00c4ff" opacity="0.48"><title>20:00 — 1 events</title></rect>
     <rect x="784.5" y="54.0" width="14.1" height="74.0" rx="2.5" fill="#ff2e93" opacity="1"><title>21:00 — 22 events</title></rect>
