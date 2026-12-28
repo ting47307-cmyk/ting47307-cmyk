@@ -61,6 +61,8 @@ I'm a second-year **Computer Science** undergrad at **Zhejiang Gongshang Univers
     </td>
     <td valign="top">
       <ul>
+        <li><a href="https://github.com/Significant-Gravitas/AutoGPT/pull/18801"><b>Significant-Gravitas/AutoGPT#18801</b></a><br/><sub>fix(backend/copilot): retire failed SDK compaction instead of saving summary</sub></li>
+        <li><a href="https://github.com/langgenius/dify/pull/49684"><b>langgenius/dify#49684</b></a><br/><sub>refactor(api): pass explicit sessions in tool transform and management services</sub></li>
         <li><a href="https://github.com/unclecode/crawl4ai/pull/2761"><b>unclecode/crawl4ai#2761</b></a><br/><sub>Return the SHA-256 fingerprint of the certificate in SSLCertificate</sub></li>
       </ul>
     </td>
