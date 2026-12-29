@@ -7,7 +7,7 @@
 <p align="center">
   <a href="mailto:ting47307@gmail.com"><img src="https://img.shields.io/badge/Email-ting47307%40gmail.com-e6007e?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/github/followers/ting47307-cmyk?label=Followers&style=flat-square&color=18181b" alt="Followers">
-  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/OSS_PRs-4_merged-00a8e8?style=flat-square&logo=github&logoColor=white" alt="Merged PRs"></a>
+  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/OSS_PRs-5_merged-00a8e8?style=flat-square&logo=github&logoColor=white" alt="Merged PRs"></a>
   <img src="https://img.shields.io/badge/Status-Open_to_Internships-2ea043?style=flat-square" alt="Open to internships">
 </p>
 
@@ -53,6 +53,7 @@ I'm a second-year **Computer Science** undergrad at **Zhejiang Gongshang Univers
   <tr>
     <td valign="top">
       <ul>
+        <li><a href="https://github.com/Significant-Gravitas/AutoGPT/pull/18801"><b>Significant-Gravitas/AutoGPT#18801</b></a><br/><sub>fix(backend/copilot): retire failed SDK compaction instead of saving summary</sub></li>
         <li><a href="https://github.com/Mai-with-u/MaiBot/pull/2669"><b>Mai-with-u/MaiBot#2669</b></a><br/><sub>feat(emoji): 支持手动刷新表情库并配置自动检查间隔</sub></li>
         <li><a href="https://github.com/ThinkInAIXYZ/deepchat/pull/2754"><b>ThinkInAIXYZ/deepchat#2754</b></a><br/><sub>fix(file): keep Word heading markers on own page</sub></li>
         <li><a href="https://github.com/StarTrail-org/LEANN/pull/578"><b>StarTrail-org/LEANN#578</b></a><br/><sub>ci(security): scan pinned uv.lock with OSV-Scanner</sub></li>
@@ -61,9 +62,8 @@ I'm a second-year **Computer Science** undergrad at **Zhejiang Gongshang Univers
     </td>
     <td valign="top">
       <ul>
-        <li><a href="https://github.com/unclecode/crawl4ai/pull/2761"><b>unclecode/crawl4ai#2761</b></a><br/><sub>Return the SHA-256 fingerprint of the certificate in SSLCertificate</sub></li>
-        <li><a href="https://github.com/Significant-Gravitas/AutoGPT/pull/18801"><b>Significant-Gravitas/AutoGPT#18801</b></a><br/><sub>fix(backend/copilot): retire failed SDK compaction instead of saving summary</sub></li>
         <li><a href="https://github.com/langgenius/dify/pull/49684"><b>langgenius/dify#49684</b></a><br/><sub>refactor(api): pass explicit sessions in tool transform and management services</sub></li>
+        <li><a href="https://github.com/unclecode/crawl4ai/pull/2761"><b>unclecode/crawl4ai#2761</b></a><br/><sub>Return the SHA-256 fingerprint of the certificate in SSLCertificate</sub></li>
       </ul>
     </td>
   </tr>
